@@ -1,5 +1,6 @@
 # 🌱 Welcome to the sesachub wiki!
 <p align="center">
+<img width="200" alt="sesachub logo" src=""/>
 </a>
 
 ## 👨‍👨‍👧‍👧 팀원 소개
