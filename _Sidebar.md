@@ -1,5 +1,5 @@
 ## 🏡 HOME
-[about SeSAC_Hub](https://github.com/purple11-11/sesachub/wiki)
+[about SeSAC_Hub](https://github.com/sabb12/sesachub/wiki)
 
 ## 📝 Docs
 - [팀 작업 규칙](https://github.com/sabb12/sesachub/wiki/%ED%8C%80-%EC%9E%91%EC%97%85-%EA%B7%9C%EC%B9%99)
